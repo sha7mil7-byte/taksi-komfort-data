@@ -1,0 +1,105 @@
+{
+ "v": 1,
+ "ts": 1797343014848,
+ "set": {
+  "showCar": false,
+  "seatPick": false,
+  "showFree": false,
+  "times": [
+   [
+    "04:00",
+    "06:00",
+    "08:00",
+    "10:00",
+    "12:00",
+    "14:00",
+    "16:00",
+    "18:00",
+    "20:00"
+   ],
+   [
+    "06:00",
+    "08:00",
+    "10:00",
+    "12:00",
+    "14:00",
+    "16:00",
+    "18:00",
+    "20:00"
+   ]
+  ],
+  "wa": "79375882939",
+  "hours": 5,
+  "opName": "",
+  "opInn": "",
+  "opAddr": ""
+ },
+ "cars": [
+  {
+   "id": "alphard",
+   "name": "Toyota Alphard",
+   "kind": "Минивэн бизнес-класса",
+   "rows": [
+    1,
+    3,
+    3
+   ],
+   "dark": false,
+   "photo": "alphard",
+   "on": true
+  },
+  {
+   "id": "carnival",
+   "name": "Kia Carnival",
+   "kind": "Семейный минивэн",
+   "rows": [
+    1,
+    3,
+    3
+   ],
+   "dark": false,
+   "photo": "carnival",
+   "on": true
+  },
+  {
+   "id": "starex",
+   "name": "Hyundai Grand Starex",
+   "kind": "Вместительный минивэн",
+   "rows": [
+    2,
+    3,
+    3
+   ],
+   "dark": true,
+   "photo": "starex",
+   "on": true
+  },
+  {
+   "id": "ford",
+   "name": "Ford Tourneo Custom",
+   "kind": "Пассажирский минивэн",
+   "rows": [
+    2,
+    3,
+    3
+   ],
+   "dark": false,
+   "photo": "ford",
+   "on": true
+  },
+  {
+   "id": "camry",
+   "name": "Toyota Camry",
+   "kind": "Седан для небольшой компании",
+   "rows": [
+    1,
+    3
+   ],
+   "dark": false,
+   "photo": "camry",
+   "on": true
+  }
+ ],
+ "avail": {},
+ "trips": {}
+}
