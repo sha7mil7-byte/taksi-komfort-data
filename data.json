@@ -1,6 +1,6 @@
 {
  "v": 1,
- "ts": 1797344024685,
+ "ts": 1797363596550,
  "set": {
   "showCar": false,
   "seatPick": false,
@@ -103,6 +103,10 @@
    "on": true
   }
  ],
- "avail": {},
+ "avail": {
+  "2026-12-16": [
+   "alphard"
+  ]
+ },
  "trips": {}
 }
