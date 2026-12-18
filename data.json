@@ -1,6 +1,6 @@
 {
  "v": 1,
- "ts": 1797363596550,
+ "ts": 1797565420993,
  "set": {
   "showCar": false,
   "seatPick": false,
@@ -14,8 +14,7 @@
     "12:00",
     "14:00",
     "16:00",
-    "18:00",
-    "20:00"
+    "18:00"
    ],
    [
     "06:00",
@@ -24,8 +23,7 @@
     "12:00",
     "14:00",
     "16:00",
-    "18:00",
-    "20:00"
+    "18:00"
    ]
   ],
   "wa": "79375882939",
@@ -100,6 +98,45 @@
    ],
    "dark": false,
    "photo": "camry",
+   "on": true
+  },
+  {
+   "id": "cmxsg1f6c",
+   "name": "Hyundai Trajet №1",
+   "kind": "Семейный минивэн",
+   "rows": [
+    1,
+    2,
+    3
+   ],
+   "dark": false,
+   "photo": "trajet",
+   "on": true
+  },
+  {
+   "id": "cmxsg1f6d",
+   "name": "Hyundai Trajet №2",
+   "kind": "Семейный минивэн",
+   "rows": [
+    1,
+    2,
+    3
+   ],
+   "dark": false,
+   "photo": "trajet",
+   "on": true
+  },
+  {
+   "id": "cmxsg1f6d",
+   "name": "Hyundai Trajet №3",
+   "kind": "Семейный минивэн",
+   "rows": [
+    1,
+    2,
+    3
+   ],
+   "dark": false,
+   "photo": "trajet",
    "on": true
   }
  ],
