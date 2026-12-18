@@ -1,6 +1,6 @@
 {
  "v": 1,
- "ts": 1797565420993,
+ "ts": 1797568575405,
  "set": {
   "showCar": false,
   "seatPick": false,
@@ -127,7 +127,7 @@
    "on": true
   },
   {
-   "id": "cmxsg1f6d",
+   "id": "cmxsg1f6d-2",
    "name": "Hyundai Trajet №3",
    "kind": "Семейный минивэн",
    "rows": [
@@ -145,5 +145,8 @@
    "alphard"
   ]
  },
- "trips": {}
+ "trips": {},
+ "done": [
+  "mxshx10ts04cv"
+ ]
 }
